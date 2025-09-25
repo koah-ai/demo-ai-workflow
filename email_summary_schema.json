@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "properties": {
+    "client_name": { "type": ["string","null"] },
+    "company":     { "type": ["string","null"] },
+    "summary":     { "type": "string" },
+    "intent":      { "type": "string", "enum": ["lead","proposal","scheduling","payment","general"] },
+    "next_action": { "type": ["string","null"] },
+    "due_date":    { "type": ["string","null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+  },
+  "required": ["summary","intent"],
+  "additionalProperties": false
+}
